@@ -1,9 +1,5 @@
 # KADRIS Monitor
 
-Version 1.1 — encrypted distribution.
+Encrypted distributions. Version 1.2 is an update for an existing installation. Download the v1.2 ZIP, extract with 7-Zip using the separately provided password, extract package.zip, and replace monitor.py. Version 1.1 is the initial installation package.
 
-Download `kadris_monitor_v1.1_encrypted.zip` and extract using 7-Zip with the separately provided password. Then extract the inner `package.zip`.
-
-SHA-256: `c13971c83e5d55f836527a7a221a76726f0afd0063ee1a550f2a8e7a756c6642`
-
-This is a test version. No credentials or unencrypted source are published here.
+Test version; live login has not yet been verified.
